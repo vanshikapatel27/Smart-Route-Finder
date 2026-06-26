@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Route Finder</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+    <link rel="stylesheet" href="/static/style.css"/>
+</head>
+<body>
+<div class="navbar">
+    <h2> 🚀Smart Route Finder</h2>
+    <div class="controls">
+        <select id="start"></select>
+        <select id="end"></select>
+        <button onclick="findRoute()">Start Navigation</button>
+    </div>
+</div>
+<div class="layout">
+    <div id="map"></div>
+    <div class="panel">
+        <h3>📍 Route Info</h3>
+        <div id="km" class="info-box"></div>
+        <h3>📊 Algorithm Comparison</h3>
+        <div id="dijkstraCard" class="card dijkstra"></div>
+        <div id="astarCard" class="card astar"></div>
+        <div id="winnerCard" class="winner"></div>
+    </div>
+</div>
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="/static/script.js"></script>
+</body>
+</html>
